@@ -1013,6 +1013,21 @@ to {
 	transform: translateY(-3px);
 }
 
+.map-container {
+    width: 100%;
+    height: 400px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+    margin-top: 20px;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
 </style>
 </head>
 
@@ -1034,13 +1049,13 @@ to {
 
 			<nav class="main-nav" id="mainNav">
 				<ul>
-					<li><a href="${pageContext.request.contextPath}/home"> <i class="fas fa-home"></i> Home
+					<li><a href="${pageContext.request.contextPath}/home"> <i class="fas fa-home"></i> HOME
 					</a></li>
 					<li><a href="${pageContext.request.contextPath}/aboutus">
-							<i class="fas fa-cogs"></i> About Us
+							<i class="fas fa-cogs"></i> ABOUT US
 					</a></li>
 					<li><a href="${pageContext.request.contextPath}/aboutproduct">
-							<i class="fas fa-th-large"></i> About Product
+							<i class="fas fa-th-large"></i> ABOUT PRODUCT
 					</a></li>
 
 
@@ -1049,7 +1064,7 @@ to {
 <li class="has-submenu">
     <a href="#" onclick="toggleSubmenu(event, this)">
         <i class="fas fa-th-large"></i>
-        Product Overview
+         PRODUCT OVERVIEW
         <i class="fa fa-chevron-down"></i>
     </a>
 
@@ -1229,7 +1244,7 @@ to {
 
 
 					<li><a href="${pageContext.request.contextPath}/contactus" class="active">
-							<i class="fas fa-users"></i> Contact Us
+							<i class="fas fa-users"></i>CONTACT US
 					</a></li>
 				</ul>
 			</nav>
@@ -1253,7 +1268,7 @@ to {
 </section>
 
 <!-- ABOUT SECTION -->
-<section class="info-section">
+<section class="info-section" hidden="hidden">
     <div class="container">
         <h2>About HealthCare Medical</h2>
         <p>
@@ -1289,7 +1304,7 @@ to {
 </section>
 
 <!-- SERVICES SECTION -->
-<section class="section-services">
+<section class="section-services" hidden="hidden">
     <div class="container">
         <div class="section-title">
             <h2>Our Medical Services</h2>
@@ -1431,7 +1446,7 @@ to {
             </div>
 
             <!-- RIGHT COLUMN: INFO / CONTENT -->
-            <div class="hero-right">
+          <!--   <div class="hero-right">
                 <h1>Need Assistance?</h1>
                 <p>Our team is ready to answer your questions and help you
                 schedule appointments, consultations, and provide support
@@ -1444,7 +1459,7 @@ to {
                 <p><strong>Outpatient Department:</strong> 8:00 AM - 8:00 PM (Mon-Sat)</p>
                 <p><strong>Emergency Department:</strong> 24/7 Open</p>
                 <p><strong>Pharmacy:</strong> 7:00 AM - 11:00 PM (Daily)</p>
-            </div>
+            </div> -->
         </div>
     </div>
 </section>
@@ -1452,7 +1467,7 @@ to {
 <!-- BOTTOM CONTENT -->
 <section class="bottom-content">
     <div class="container">
-        <h2>Why Choose HealthCare Medical?</h2>
+        <h2>Why Choose Manas-Yuvicare?</h2>
         <p>We combine compassionate care with advanced medical technology to ensure the best outcomes for our patients. Our expert doctors provide personalized treatment plans to meet individual needs.</p>
         <p>We offer 24/7 services, modern facilities, and dedicated staff to make your healthcare experience seamless and comfortable. Our commitment to excellence has made us one of the most trusted healthcare providers in the region.</p>
         <p>With NABH accreditation and ISO certification, we maintain the highest standards of quality and patient safety in all our services.</p>
@@ -1460,7 +1475,21 @@ to {
 </section>
 
 
+	 <div class="container">
 	
+	<div class="map-container">
+    <iframe
+        src="https://maps.google.com/maps?q=MANAS%20Agro%20Industries%20Infrastructure%20Limited%20(Head%20Office),%20Nagpur&z=17&output=embed"
+        width="100%"
+        height="100%"
+        style="border:0;"
+        allowfullscreen
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</div>
+	
+	</div>
 	<!-- MAIN CONTENT -->
 	<div class="main">
 	
@@ -1472,9 +1501,7 @@ to {
 			<!-- 1. OPD Dashboard -->
 			<div class="section">
 				<div class="section-header">Login</div>
-				<ul class="section-list">
-					<li>This is the first page where user lands after logging in the system.</li>
-				</ul>
+				
 				<div class="section-content text-center">
 					<img src="${pageContext.request.contextPath}/views/images/login.png"
 						alt="Main Dashboard" />
@@ -1487,6 +1514,7 @@ to {
 			<div class="section">
 				<div class="section-header">Main Dashobard</div>
 				<ul class="section-list">
+				    <li>This is the first page where user lands after logging in the system.</li>
 					<li>It displays the icons of various modules.</li>
 					<li>The user can see  icons for only those modules to which he has an access.</li>
 				</ul>
@@ -3073,8 +3101,8 @@ to {
 				<div class="footer-col">
 					<h3>Our Products</h3>
 					<ul class="footer-links">
-						<li><i class="fas fa-chevron-right"></i>
-								YUVICARE HIMS Pro</li>
+						<!-- <li><i class="fas fa-chevron-right"></i>
+								YUVICARE HIMS Pro</li> -->
 						<li><i class="fas fa-chevron-right"></i>
 								YUVICARE Clinic</li>
 						<li><i class="fas fa-chevron-right"></i>

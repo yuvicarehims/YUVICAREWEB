@@ -1245,13 +1245,13 @@ to {
 
 			<nav class="main-nav" id="mainNav">
 				<ul>
-					<li><a href="${pageContext.request.contextPath}/home"> <i class="fas fa-home"></i> Home
+					<li><a href="${pageContext.request.contextPath}/home"> <i class="fas fa-home"></i> HOME
 					</a></li>
 					<li><a href="${pageContext.request.contextPath}/aboutus" class="active">
-							<i class="fas fa-cogs"></i> About Us
+							<i class="fas fa-cogs"></i> ABOUT US
 					</a></li>
 					<li><a href="${pageContext.request.contextPath}/aboutproduct">
-							<i class="fas fa-th-large"></i> About Product
+							<i class="fas fa-th-large"></i> ABOUT PRODUCT
 					</a></li>
 
 
@@ -1260,7 +1260,7 @@ to {
 <li class="has-submenu">
     <a href="#" onclick="toggleSubmenu(event, this)">
         <i class="fas fa-th-large"></i>
-        Product Overview
+         PRODUCT OVERVIEW
         <i class="fa fa-chevron-down"></i>
     </a>
 
@@ -1441,7 +1441,7 @@ to {
 
 
 					<li><a href="${pageContext.request.contextPath}/contactus">
-							<i class="fas fa-users"></i> Contact Us
+							<i class="fas fa-users"></i> CONTACT US
 					</a></li>
 				</ul>
 			</nav>
@@ -1460,7 +1460,7 @@ to {
  
                     <p>Manas Agro Industries & Infrastructure Ltd is a MULTI SEGMENT deemed public limited company registered in India with  sale revenue of about INR 650 Crores (USD 88 Million approx.).</p>
                     <p>It has recently commenced its services in the healthcare industry by introducing a Hospital Information Management system under the name & style of “YUVICARE”.</p>
-                    <p>For more details visit website (Link)</p>
+                    <p>For more details visit website (<a href="https://manasindustry.com/" target="_blank">https://manasindustry.com/</a>)</p>
                      <a href="#story" class="btn btn-primary">Discover Our Journey</a>
                 </div>
                 <div class="about-hero-image">
@@ -1561,7 +1561,7 @@ to {
             <div class="story-section" id="story">
                 <div class="story-content">
                     <h2>Our Journey in Healthcare Technology</h2>
-                    <p>Founded in 2010 by healthcare professionals and technology experts, YUVICARE began with a simple mission: to solve the complex operational challenges faced by hospitals through intelligent software solutions.</p>
+                    <p>Founded in 2020 by healthcare professionals and technology experts, YUVICARE began with a simple mission: to solve the complex operational challenges faced by hospitals through intelligent software solutions.</p>
                     <p>What started as a small team developing custom solutions for local hospitals has grown into a comprehensive Hospital Information Management System serving over 500 healthcare institutions across India and expanding globally.</p>
                     <p>Our journey is marked by continuous innovation, deep industry understanding, and an unwavering commitment to improving healthcare delivery through technology.</p>
                     <a href="${pageContext.request.contextPath}/contactus" class="btn btn-primary">Partner With Us</a>
@@ -1572,7 +1572,7 @@ to {
             </div>
 
             <!-- Team Section -->
-            <div class="team-section">
+            <div class="team-section" hidden="hidden">
                 <h2 class="section-title">Meet Our Leadership</h2>
                 <div class="team-grid">
                     <div class="team-member animate-fade-in-up">
@@ -1670,9 +1670,7 @@ to {
 			<!-- 1. OPD Dashboard -->
 			<div class="section">
 				<div class="section-header">Login</div>
-				<ul class="section-list">
-					<li>This is the first page where user lands after logging in the system.</li>
-				</ul>
+			
 				<div class="section-content text-center">
 					<img src="${pageContext.request.contextPath}/views/images/login.png"
 						alt="Main Dashboard" />
@@ -1685,6 +1683,7 @@ to {
 			<div class="section">
 				<div class="section-header">Main Dashobard</div>
 				<ul class="section-list">
+				    <li>This is the first page where user lands after logging in the system.</li>
 					<li>It displays the icons of various modules.</li>
 					<li>The user can see  icons for only those modules to which he has an access.</li>
 				</ul>
@@ -3273,8 +3272,8 @@ to {
 				<div class="footer-col">
 					<h3>Our Products</h3>
 					<ul class="footer-links">
-						<li><i class="fas fa-chevron-right"></i>
-								YUVICARE HIMS Pro</li>
+						<!-- <li><i class="fas fa-chevron-right"></i>
+								YUVICARE HIMS Pro</li> -->
 						<li><i class="fas fa-chevron-right"></i>
 								YUVICARE Clinic</li>
 						<li><i class="fas fa-chevron-right"></i>

@@ -2691,13 +2691,13 @@ to {
 			<nav class="main-nav" id="mainNav">
 				<ul>
 					<li><a href="${pageContext.request.contextPath}/home"
-						class="active"> <i class="fas fa-home"></i> Home
+						class="active"> <i class="fas fa-home"></i> HOME
 					</a></li>
 					<li><a href="${pageContext.request.contextPath}/aboutus">
-							<i class="fas fa-cogs"></i> About Us
+							<i class="fas fa-cogs"></i> ABOUT US
 					</a></li>
 					<li><a href="${pageContext.request.contextPath}/aboutproduct">
-							<i class="fas fa-th-large"></i> About Product
+							<i class="fas fa-th-large"></i> ABOUT PRODUCT
 					</a></li>
 
 
@@ -2706,7 +2706,7 @@ to {
 <li class="has-submenu">
     <a href="#" onclick="toggleSubmenu(event, this)">
         <i class="fas fa-th-large"></i>
-        Product Overview
+        PRODUCT OVERVIEW
         <i class="fa fa-chevron-down"></i>
     </a>
 
@@ -2885,7 +2885,7 @@ to {
 
 
 					<li><a href="${pageContext.request.contextPath}/contactus">
-							<i class="fas fa-users"></i> Contact Us
+							<i class="fas fa-users"></i>CONTACT US
 					</a></li>
 				</ul>
 			</nav>
@@ -2978,7 +2978,7 @@ to {
 		<div class="features-bg"></div>
 		<div class="container">
 			<div class="section-header">
-				<span class="tag">Why Choose YUVICARE</span>
+				<span class="tag">Why Choose Manas-Yuvicare</span>
 				<h2>Enterprise-Grade Hospital Management</h2>
 				<p class="section-subtitle">Our platform is designed to handle
 					the complexity of modern healthcare institutions while maintaining
@@ -3362,7 +3362,7 @@ to {
 	</section>
 
 	<!-- ===== Testimonials Section ===== -->
-	<section class="testimonials" id="testimonials">
+	<section class="testimonials" id="testimonials" hidden="hidden">
 		<div class="container">
 			<div class="testimonials-header animate-fade-in-up">
 				<div class="trusted-badge pulse-animation">
@@ -3548,7 +3548,7 @@ to {
 				<a href="#" class="btn btn-white pulse-animation">Request a
 					Personalized Demo <i class="fas fa-calendar-alt"></i>
 				</a> <a href="tel:+919876543210" class="btn btn-secondary"> <i
-					class="fas fa-phone"></i> Call Us: +91 98765 43210
+					class="fas fa-phone"></i> Call Us: +91 9156248809
 				</a>
 			</div>
 		</div>
@@ -3567,9 +3567,7 @@ to {
 			<!-- 1. OPD Dashboard -->
 			<div class="section">
 				<div class="section-header">Login</div>
-				<ul class="section-list">
-					<li>This is the first page where user lands after logging in the system.</li>
-				</ul>
+				
 				<div class="section-content text-center">
 					<img src="${pageContext.request.contextPath}/views/images/login.png"
 						alt="Main Dashboard" />
@@ -3582,6 +3580,7 @@ to {
 			<div class="section">
 				<div class="section-header">Main Dashobard</div>
 				<ul class="section-list">
+				    <li>This is the first page where user lands after logging in the system.</li>
 					<li>It displays the icons of various modules.</li>
 					<li>The user can see  icons for only those modules to which he has an access.</li>
 				</ul>
@@ -5170,8 +5169,8 @@ to {
 				<div class="footer-col">
 					<h3>Our Products</h3>
 					<ul class="footer-links">
-						<li><i class="fas fa-chevron-right"></i>
-								YUVICARE HIMS Pro</li>
+						<!-- <li><i class="fas fa-chevron-right"></i>
+								YUVICARE HIMS Pro</li> -->
 						<li><i class="fas fa-chevron-right"></i>
 								YUVICARE Clinic</li>
 						<li><i class="fas fa-chevron-right"></i>

@@ -918,71 +918,70 @@ to {
 }
 
 
+ /* ===== Footer ===== */
+    footer {
+        background: #1a1a1a;
+        color: var(--white);
+        padding: 60px 0 20px;
+        position: relative;
+    }
 
-/* ===== Footer ===== */
-footer {
-	background: #1a1a1a;
-	color: var(--white);
-	padding: 80px 0 30px;
-	position: relative;
-}
+    footer::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 4px;
+        background: linear-gradient(135deg, var(--primary), var(--accent));
+    }
 
-footer::before {
-	content: '';
-	position: absolute;
-	top: 0;
-	left: 0;
-	width: 100%;
-	height: 4px;
-	background: var(--gradient-primary);
-}
+    .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 10px;
+        margin-bottom: 0px;
+    }
 
-.footer-grid {
-	display: grid;
-	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-	gap: 40px;
-	margin-bottom: 50px;
-}
+    .footer-col h3 {
+        font-size: 1.25rem;
+        margin-bottom: 25px;
+        color: var(--white);
+        position: relative;
+        padding-bottom: 10px;
+    }
 
-.footer-col h3 {
-	font-size: 1.25rem;
-	margin-bottom: 25px;
-	color: var(--white);
-	position: relative;
-	padding-bottom: 15px;
-}
+    .footer-col h3::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 40px;
+        height: 2px;
+        background: var(--primary);
+    }
 
-.footer-col h3::after {
-	content: '';
-	position: absolute;
-	bottom: 0;
-	left: 0;
-	width: 40px;
-	height: 3px;
-	background: var(--primary);
-}
+    .footer-links {
+        list-style: none;
+    }
 
-.footer-links {
-	list-style: none;
-}
+    .footer-links li {
+        margin-bottom: 12px;
+    }
 
-.footer-links li {
-	margin-bottom: 12px;
-}
+    .footer-links a {
+        color: #bbb;
+        text-decoration: none;
+        transition: var(--transition);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
 
-.footer-links a {
-	color: #bbb;
-	text-decoration: none;
-	transition: var(--transition);
-	display: flex;
-	align-items: center;
-	gap: 10px;
-}
-
-.footer-links a:hover {
-	color: var(--primary);
-	padding-left: 5px;
-}
+    .footer-links a:hover {
+        color: var(--primary);
+        padding-left: 5px;
+    }
 .social-links {
 	display: flex;
 	gap: 15px;
@@ -1054,13 +1053,13 @@ footer::before {
 
 			<nav class="main-nav" id="mainNav">
 				<ul>
-					<li><a href="${pageContext.request.contextPath}/home"> <i class="fas fa-home"></i> Home
+					<li><a href="${pageContext.request.contextPath}/home"> <i class="fas fa-home"></i> HOME
 					</a></li>
 					<li><a href="${pageContext.request.contextPath}/aboutus">
-							<i class="fas fa-cogs"></i> About Us
+							<i class="fas fa-cogs"></i> ABOUT US
 					</a></li>
 					<li><a href="${pageContext.request.contextPath}/aboutproduct" class="active">
-							<i class="fas fa-th-large"></i> About Product
+							<i class="fas fa-th-large"></i> ABOUT PRODUCT
 					</a></li>
 
 
@@ -1069,7 +1068,7 @@ footer::before {
 <li class="has-submenu">
     <a href="#" onclick="toggleSubmenu(event, this)">
         <i class="fas fa-th-large"></i>
-        Product Overview
+         PRODUCT OVERVIEW
         <i class="fa fa-chevron-down"></i>
     </a>
 
@@ -1249,7 +1248,7 @@ footer::before {
 
 
 					<li><a href="${pageContext.request.contextPath}/contactus">
-							<i class="fas fa-users"></i> Contact Us
+							<i class="fas fa-users"></i> CONTACT US
 					</a></li>
 				</ul>
 			</nav>
@@ -1476,9 +1475,7 @@ footer::before {
 			<!-- 1. OPD Dashboard -->
 			<div class="section">
 				<div class="section-header">Login</div>
-				<ul class="section-list">
-					<li>This is the first page where user lands after logging in the system.</li>
-				</ul>
+				
 				<div class="section-content text-center">
 					<img src="${pageContext.request.contextPath}/views/images/login.png"
 						alt="Main Dashboard" />
@@ -1491,6 +1488,7 @@ footer::before {
 			<div class="section">
 				<div class="section-header">Main Dashobard</div>
 				<ul class="section-list">
+				    <li>This is the first page where user lands after logging in the system.</li>
 					<li>It displays the icons of various modules.</li>
 					<li>The user can see  icons for only those modules to which he has an access.</li>
 				</ul>
@@ -3038,10 +3036,13 @@ footer::before {
 
 
 </div>
-<footer>
-		<div class="container">
-			<div class="footer-grid">
-				<div class="footer-col">
+
+
+<!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
 					<div class="main-logo-text">
 					<img src="views/images/Manas_Yuvicare_Teal_Logo.png" height="50"
 						width="150" style="background-color: white;">
@@ -3049,7 +3050,7 @@ footer::before {
 					<p style="color: #bbb; margin-bottom: 20px; line-height: 1.7;">Complete
 						Hospital Information Management System.</p>
 					<div class="social-links">
-						<a href="https://www.facebook.com/share/1G5y5J3xwt/" target="_blank"><i
+					<a href="https://www.facebook.com/share/1G5y5J3xwt/" target="_blank"><i
 							class="fab fa-facebook-f"></i></a> 
 						<!-- <a href="#"><i class="fab fa-twitter"></i></a>  -->
 						<a href="https://www.linkedin.com/company/manas-yuvicare-hims" target="_blank"><i class="fab fa-linkedin-in"></i></a> 
@@ -3057,8 +3058,8 @@ footer::before {
 					    <a href="https://www.instagram.com/invites/contact/?utm_source=ig_contact_invite&utm_medium=copy_link&utm_content=yoy7qna" target="_blank"><i class="fab fa-instagram"></i></a>
 					</div>
 				</div>
-
-				<div class="footer-col">
+                
+              <div class="footer-col">
 					<h3>Quick Links</h3>
 					<ul class="footer-links">
 						<li><a href="#home"><i class="fas fa-chevron-right"></i>
@@ -3077,8 +3078,8 @@ footer::before {
 				<div class="footer-col">
 					<h3>Our Products</h3>
 					<ul class="footer-links">
-						<li><i class="fas fa-chevron-right"></i>
-								YUVICARE HIMS Pro</li>
+						<!-- <li><i class="fas fa-chevron-right"></i>
+								YUVICARE HIMS Pro</li> -->
 						<li><i class="fas fa-chevron-right"></i>
 								YUVICARE Clinic</li>
 						<li><i class="fas fa-chevron-right"></i>
@@ -3090,50 +3091,57 @@ footer::before {
 					</ul>
 				</div>
 
-				<div class="footer-col">
-					<h3>Contact Us</h3>
-					<ul class="contact-info">
-						<li><i class="fas fa-map-marker-alt"></i>
-							<div>
-								<strong>Head Office</strong>
+                
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Head Office</strong>
 								<p>4th Floor, Gupta Tower, Science college Road, Civil
 									Lines, Nagpur – 440001 (MS) INDIA</p>
-							</div></li>
-						<li><i class="fas fa-phone"></i>
-							<div>
-								<strong>Mobile</strong>
-								<p>9156248809, 9699836133</p>
-							</div></li>
-							
-							 <li>
+							</div>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <strong>Mobile</strong>
+                                <p>9156248809, 9699836133</p>
+                            </div>
+                        </li>
+                        <li>
                            <i class="fa-solid fa-tty"></i></i>
                             <div>
                                 <strong>Phone</strong>
                                 <p>0712 2557474, 0712 2557575</p>
                             </div>
                         </li>
-						<li><i class="fas fa-envelope"></i>
-							<div>
-								<strong>Email</strong>
-								<p>yuvicare.hims@manasindustry.com</p>
-							</div></li>
-						<li><i class="fas fa-clock"></i>
-							<div>
-								<strong>Support Hours</strong>
-								<p>24/7 Support Available</p>
-							</div></li>
-					</ul>
-				</div>
-			</div>
-
-			<div class="copyright">
-				<p>
-					© 2020 YUVICARE Hospital Information Management System. All rights
-					reserved.
-				</p>
-			</div>
-		</div>
-	</footer>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>Email</strong>
+                                <p>yuvicare.hims@manasindustry.com</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <strong>Support Hours</strong>
+                                <p>24/7 Support Available</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>© 2020 YUVICARE Hospital Information Management System. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
         
         
