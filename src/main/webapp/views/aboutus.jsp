@@ -1464,7 +1464,7 @@ to {
                      <a href="#story" class="btn btn-primary">Discover Our Journey</a>
                 </div>
                 <div class="about-hero-image">
-                    <img src="${pageContext.request.contextPath}/views/images/hospital2.jpg" alt="Modern Hospital Care">
+                    <img src="${pageContext.request.contextPath}/views/images/About us 2.png" alt="Modern Hospital Care">
                 </div>
             </div>
         </div>
@@ -1504,7 +1504,7 @@ to {
                     <p>We envision a future where every healthcare institution operates with maximum efficiency, minimal errors, and optimal patient outcomes through intelligent technology.</p>
                 </div>
             </div>
-
+<br><br>
             <!-- Core Values Section -->
             <div class="values-section">
                 <h2 class="section-title">Our Core Values</h2>
@@ -3243,6 +3243,13 @@ to {
 				</div>
 					<p style="color: #bbb; margin-bottom: 20px; line-height: 1.7;">Complete
 						Hospital Information Management System.</p>
+						
+						 <p>
+                            <i class="fas fa-clock"></i>
+                          
+                                <strong>Support Hours</strong><br>
+                              24/7 Support Available
+                        </p>
 					<div class="social-links">
 					<a href="https://www.facebook.com/share/1G5y5J3xwt/" target="_blank"><i
 							class="fab fa-facebook-f"></i></a> 
@@ -3264,6 +3271,12 @@ to {
 								About Product</a></li>
 						<li><a href="${pageContext.request.contextPath}/contactus"><i class="fas fa-chevron-right"></i>
 								Contact Us</a></li>
+					    <li>
+                            <i class="fas fa-envelope"></i>
+                          
+                                <strong>Email</strong><br>
+                                yuvicare.hims@manasindustry.com
+                        </li>
 						<!-- <li><a href="#contact"><i class="fas fa-chevron-right"></i>
 								Contact</a></li> -->
 					</ul>
@@ -3311,20 +3324,8 @@ to {
                                 <p>0712 2557474, 0712 2557575</p>
                             </div>
                         </li>
-                        <li>
-                            <i class="fas fa-envelope"></i>
-                            <div>
-                                <strong>Email</strong>
-                                <p>yuvicare.hims@manasindustry.com</p>
-                            </div>
-                        </li>
-                        <li>
-                            <i class="fas fa-clock"></i>
-                            <div>
-                                <strong>Support Hours</strong>
-                                <p>24/7 Support Available</p>
-                            </div>
-                        </li>
+                       
+                       
                     </ul>
                 </div>
             </div>

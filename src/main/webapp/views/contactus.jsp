@@ -1028,6 +1028,142 @@ to {
     border: 0;
     display: block;
 }
+
+
+/* ==============================
+   CONTACT SECTION
+============================== */
+.contact-section {
+    padding: 60px 20px;
+    margin-bottom: 35px;
+    box-sizing: border-box;
+}
+
+.contact-section .section-title {
+    margin-bottom: 35px;
+}
+
+.contact-section .section-title h2 {
+    margin-bottom: 12px;
+}
+
+.contact-section .section-title p {
+    margin-bottom: 0;
+}
+
+.contact-container {
+    margin-top: 25px;
+}
+
+/* Contact form spacing */
+.contact-form {
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.contact-form .form-title {
+    margin-bottom: 12px;
+}
+
+.contact-form .form-subtitle {
+    margin-bottom: 25px;
+}
+
+.contact-form .form-row {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 20px;
+}
+
+.contact-form .form-group {
+    margin-bottom: 22px;
+}
+
+.contact-form .form-note {
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* ==============================
+   BOTTOM CONTENT
+============================== */
+.bottom-content {
+    padding: 45px 20px;
+    margin-top: 35px;
+    margin-bottom: 35px;
+    box-sizing: border-box;
+}
+
+.bottom-content h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.bottom-content p {
+    margin-top: 0;
+    margin-bottom: 18px;
+    line-height: 1.7;
+}
+
+.bottom-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* ==============================
+   GOOGLE MAP SECTION
+============================== */
+.map-container {
+    width: 100%;
+    height: 400px;
+    margin-top: 35px;
+    margin-bottom: 35px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+/* ==============================
+   RESPONSIVE SPACING
+============================== */
+@media (max-width: 768px) {
+
+    .contact-section {
+        padding: 40px 15px;
+        margin-bottom: 20px;
+    }
+
+    .contact-container {
+        margin-top: 20px;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+
+    .contact-form .form-row {
+        flex-direction: column;
+        gap: 0;
+        margin-bottom: 0;
+    }
+
+    .bottom-content {
+        padding: 30px 15px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    .map-container {
+        height: 300px;
+        margin-top: 25px;
+        margin-bottom: 25px;
+    }
+}
 </style>
 </head>
 
@@ -1263,7 +1399,7 @@ to {
         </div>
     </div>
     <div class="hero-image">
-        <img src="${pageContext.request.contextPath}/views/images/hospital3.jpg" alt="Medical Support Team">
+        <img src="${pageContext.request.contextPath}/views/images/Contact Us (2).png" alt="Medical Support Team" width="500" height="500">
     </div>
 </section>
 
@@ -1463,33 +1599,55 @@ to {
         </div>
     </div>
 </section>
-
 <!-- BOTTOM CONTENT -->
 <section class="bottom-content">
     <div class="container">
+
         <h2>Why Choose Manas-Yuvicare?</h2>
-        <p>We combine compassionate care with advanced medical technology to ensure the best outcomes for our patients. Our expert doctors provide personalized treatment plans to meet individual needs.</p>
-        <p>We offer 24/7 services, modern facilities, and dedicated staff to make your healthcare experience seamless and comfortable. Our commitment to excellence has made us one of the most trusted healthcare providers in the region.</p>
-        <p>With NABH accreditation and ISO certification, we maintain the highest standards of quality and patient safety in all our services.</p>
+
+        <p>
+            We combine compassionate care with advanced medical technology
+            to ensure the best outcomes for our patients. Our expert doctors
+            provide personalized treatment plans to meet individual needs.
+        </p>
+
+        <p>
+            We offer 24/7 services, modern facilities, and dedicated staff
+            to make your healthcare experience seamless and comfortable.
+            Our commitment to excellence has made us one of the most trusted
+            healthcare providers in the region.
+        </p>
+
+        <p>
+            With NABH accreditation and ISO certification, we maintain the
+            highest standards of quality and patient safety in all our services.
+        </p>
+
     </div>
 </section>
 
+<!-- GOOGLE MAP SECTION -->
+<section class="bottom-content map-section">
 
-	 <div class="container">
-	
-	<div class="map-container">
-    <iframe
-        src="https://maps.google.com/maps?q=MANAS%20Agro%20Industries%20Infrastructure%20Limited%20(Head%20Office),%20Nagpur&z=17&output=embed"
-        width="100%"
-        height="100%"
-        style="border:0;"
-        allowfullscreen
-        loading="lazy"
-        referrerpolicy="no-referrer-when-downgrade">
-    </iframe>
-</div>
-	
-	</div>
+    <div class="container">
+
+        <div class="map-container">
+
+            <iframe
+                src="https://maps.google.com/maps?q=MANAS%20Agro%20Industries%20Infrastructure%20Limited%20(Head%20Office),%20Nagpur&z=17&output=embed"
+                width="100%"
+                height="100%"
+                style="border:0;"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+
+        </div>
+
+    </div>
+
+</section>
 	<!-- MAIN CONTENT -->
 	<div class="main">
 	
@@ -3072,6 +3230,8 @@ to {
 				</div>
 					<p style="color: #bbb; margin-bottom: 20px; line-height: 1.7;">Complete
 						Hospital Information Management System.</p>
+						
+					<p><i class="fas fa-clock"></i> Emergency: 24/7</p>
 					<div class="social-links">
 						<a href="https://www.facebook.com/share/1G5y5J3xwt/" target="_blank"><i
 							class="fab fa-facebook-f"></i></a> 
@@ -3093,6 +3253,7 @@ to {
 								About Product</a></li>
 						<li><a href="${pageContext.request.contextPath}/contactus"><i class="fas fa-chevron-right"></i>
 								Contact Us</a></li>
+						<li><i class="fa-solid fa-tty"></i> 0712 2557474, 0712 2557575</li>
 						<!-- <li><a href="#contact"><i class="fas fa-chevron-right"></i>
 								Contact</a></li> -->
 					</ul>
@@ -3111,6 +3272,7 @@ to {
 								YUVICARE Pharmacy</li>
 						<li><i class="fas fa-chevron-right"></i>
 								YUVICARE Telemedicine</li>
+						<li><i class="fas fa-phone"></i>9156248809, 9699836133</li>
 					</ul>
 				</div>
 
@@ -3121,14 +3283,14 @@ to {
 					<li><i class="fas fa-map-marker-alt"></i> 4th Floor, Gupta
 						Tower, Science college Road, Civil Lines, Nagpur – 440001 (MS)
 						INDIA</li>
-					<li><i class="fas fa-phone"></i>9156248809, 9699836133</li>
-					<li><i class="fa-solid fa-tty"></i> 0712 2557474, 0712 2557575</li>
+			
+					
 					<li><i class="fas fa-envelope"></i>yuvicare.hims@manasindustry.com</li>
-					<li><i class="fas fa-clock"></i> Emergency: 24/7</li>
+					
 				</ul>
 			</div>
 		</div>
-    
+    <br>
     <div class="bottom">
         <p>  2020 HealthCare Medical Center. All Rights Reserved.</p>
          </div>

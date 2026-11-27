@@ -918,70 +918,88 @@ to {
 }
 
 
- /* ===== Footer ===== */
-    footer {
-        background: #1a1a1a;
-        color: var(--white);
-        padding: 60px 0 20px;
-        position: relative;
-    }
 
-    footer::before {
-        content: '';
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 4px;
-        background: linear-gradient(135deg, var(--primary), var(--accent));
-    }
+/* BOTTOM CONTENT */
+.bottom-content{
+    background:#fff;
+    padding:0px 20px;
+    margin-top:10px;
+    box-shadow:var(--shadow);
+}
+.bottom-content h2{
+    font-family:'Poppins',sans-serif;
+    color:var(--primary-dark);
+    font-size:2.5rem;
+    margin-bottom:25px;
+}
+.bottom-content p{
+    font-size:1.1rem;
+    line-height:1.7;
+    color:#555;
+    margin-bottom:20px;
+}
 
-    .footer-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-        gap: 10px;
-        margin-bottom: 0px;
-    }
+.bottom {
+    text-align: center;
+    border-top: 1px solid #333;
+}
 
-    .footer-col h3 {
-        font-size: 1.25rem;
-        margin-bottom: 25px;
-        color: var(--white);
-        position: relative;
-        padding-bottom: 10px;
-    }
+.bottom p {
+    color: #888;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
 
-    .footer-col h3::after {
-        content: '';
-        position: absolute;
-        bottom: 0;
-        left: 0;
-        width: 40px;
-        height: 2px;
-        background: var(--primary);
-    }
+.bottom a {
+    color: #aaa;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
 
-    .footer-links {
-        list-style: none;
-    }
+.bottom a:hover {
+    color: var(--secondary);
+}
 
-    .footer-links li {
-        margin-bottom: 12px;
-    }
+/* FOOTER */
+footer{
+    background:#1a1a1a;
+    color:#fff;
+    padding:60px 0 20px;
+    margin-top:80px;
+}
 
-    .footer-links a {
-        color: #bbb;
-        text-decoration: none;
-        transition: var(--transition);
-        display: flex;
-        align-items: center;
-        gap: 10px;
-    }
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
 
-    .footer-links a:hover {
-        color: var(--primary);
-        padding-left: 5px;
-    }
+.footer-column h3 {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    color: var(--white);
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.footer-column h3::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40px;
+    height: 2px;
+    background: var(--primary);
+}
+
+.footer-about p {
+    color: #aaa;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
 .social-links {
 	display: flex;
 	gap: 15px;
@@ -1265,7 +1283,7 @@ to {
                 </div>
                 <div class="carousel-inner">
                     <div class="carousel-item active">
-                        <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
+                        <img  src="${pageContext.request.contextPath}/views/images/About Product (3).png"
                             alt="Hospital Room">
                         <div class="carousel-overlay">
                             <h1>Healthcare Management System</h1>
@@ -1274,7 +1292,7 @@ to {
                         </div>
                     </div>
                     <div class="carousel-item">
-                        <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
+                        <img  src="${pageContext.request.contextPath}/views/images/About product 2 (3).png"
                             alt="Medical Lab">
                         <div class="carousel-overlay">
                             <h1>Advanced Clinical Excellence</h1>
@@ -1283,7 +1301,7 @@ to {
                         </div>
                     </div>
                     <div class="carousel-item">
-                        <img src="https://images.unsplash.com/photo-1581056771107-24ca5f033842?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
+                        <img src="${pageContext.request.contextPath}/views/images/About Product 3 (3).png"
                             alt="Hospital Monitoring">
                         <div class="carousel-overlay">
                             <h1>Real-Time Operational Insights</h1>
@@ -3037,20 +3055,20 @@ to {
 
 </div>
 
-
-<!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-col">
+<!-- FOOTER -->
+<footer>
+    <div class="footer-container">
+        <div class="footer-col">
 					<div class="main-logo-text">
 					<img src="views/images/Manas_Yuvicare_Teal_Logo.png" height="50"
 						width="150" style="background-color: white;">
 				</div>
 					<p style="color: #bbb; margin-bottom: 20px; line-height: 1.7;">Complete
 						Hospital Information Management System.</p>
+						
+					<p><i class="fas fa-clock"></i> Emergency: 24/7</p>
 					<div class="social-links">
-					<a href="https://www.facebook.com/share/1G5y5J3xwt/" target="_blank"><i
+						<a href="https://www.facebook.com/share/1G5y5J3xwt/" target="_blank"><i
 							class="fab fa-facebook-f"></i></a> 
 						<!-- <a href="#"><i class="fab fa-twitter"></i></a>  -->
 						<a href="https://www.linkedin.com/company/manas-yuvicare-hims" target="_blank"><i class="fab fa-linkedin-in"></i></a> 
@@ -3058,8 +3076,8 @@ to {
 					    <a href="https://www.instagram.com/invites/contact/?utm_source=ig_contact_invite&utm_medium=copy_link&utm_content=yoy7qna" target="_blank"><i class="fab fa-instagram"></i></a>
 					</div>
 				</div>
-                
-              <div class="footer-col">
+        
+    <div class="footer-col">
 					<h3>Quick Links</h3>
 					<ul class="footer-links">
 						<li><a href="#home"><i class="fas fa-chevron-right"></i>
@@ -3070,6 +3088,7 @@ to {
 								About Product</a></li>
 						<li><a href="${pageContext.request.contextPath}/contactus"><i class="fas fa-chevron-right"></i>
 								Contact Us</a></li>
+						<li><i class="fa-solid fa-tty"></i>&nbsp;&nbsp; 0712 2557474, 0712 2557575</li>
 						<!-- <li><a href="#contact"><i class="fas fa-chevron-right"></i>
 								Contact</a></li> -->
 					</ul>
@@ -3088,59 +3107,29 @@ to {
 								YUVICARE Pharmacy</li>
 						<li><i class="fas fa-chevron-right"></i>
 								YUVICARE Telemedicine</li>
+						<li><i class="fas fa-phone"></i>&nbsp;&nbsp;9156248809, 9699836133</li>
 					</ul>
 				</div>
 
-                
-                <div class="footer-col">
-                    <h3>Contact Us</h3>
-                    <ul class="contact-info">
-                        <li>
-                            <i class="fas fa-map-marker-alt"></i>
-                            <div>
-                                <strong>Head Office</strong>
-								<p>4th Floor, Gupta Tower, Science college Road, Civil
-									Lines, Nagpur – 440001 (MS) INDIA</p>
-							</div>
-                        </li>
-                        <li>
-                            <i class="fas fa-phone"></i>
-                            <div>
-                                <strong>Mobile</strong>
-                                <p>9156248809, 9699836133</p>
-                            </div>
-                        </li>
-                        <li>
-                           <i class="fa-solid fa-tty"></i></i>
-                            <div>
-                                <strong>Phone</strong>
-                                <p>0712 2557474, 0712 2557575</p>
-                            </div>
-                        </li>
-                        <li>
-                            <i class="fas fa-envelope"></i>
-                            <div>
-                                <strong>Email</strong>
-                                <p>yuvicare.hims@manasindustry.com</p>
-                            </div>
-                        </li>
-                        <li>
-                            <i class="fas fa-clock"></i>
-                            <div>
-                                <strong>Support Hours</strong>
-                                <p>24/7 Support Available</p>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-            
-            <div class="copyright">
-                <p>© 2020 YUVICARE Hospital Information Management System. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
-    
+
+			<div class="footer-column">
+				<h3>Contact Info</h3>
+				<ul class="footer-links">
+					<li><i class="fas fa-map-marker-alt"></i> 4th Floor, Gupta
+						Tower, Science college Road, Civil Lines, Nagpur – 440001 (MS)
+						INDIA</li>
+			
+					
+					<li><i class="fas fa-envelope"></i>yuvicare.hims@manasindustry.com</li>
+					
+				</ul>
+			</div>
+		</div>
+    <br>
+        <div class="bottom">
+          <p>  2020 HealthCare Medical Center. All Rights Reserved.</p>
+         </div>
+</footer>
     
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
         

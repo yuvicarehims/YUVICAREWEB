@@ -350,30 +350,30 @@ h2::after {
 /* Slide 1 */
 .slide-1 {
 	background-image:
-		url('${pageContext.request.contextPath}/views/images/hospital5.jpg');
+		url('${pageContext.request.contextPath}/views/images/Doctor home page (2).png');
 }
 
 /* Slide 2 */
 .slide-2 {
 	background-image:
-		url('${pageContext.request.contextPath}/views/images/hospital2.jpg');
+		url('${pageContext.request.contextPath}/views/images/ICU team Home page (2).png');
 }
 
 /* Slide 3 */
 .slide-3 {
 	background-image:
-		url('${pageContext.request.contextPath}/views/images/hospital3.jpg');
+		url('${pageContext.request.contextPath}/views/images/Vaccination Home page (2).png');
 }
 
 /* Slide 4 */
 .slide-4 {
 	background-image:
-		url('${pageContext.request.contextPath}/views/images/hospital4.jpg');
+		url('${pageContext.request.contextPath}/views/images/Pharmacy  Home Page (2).png');
 }
 /* Slide 5 (optional – reuse image or remove slide-5 HTML) */
 .slide-5 {
 	background-image:
-		url('${pageContext.request.contextPath}/views/images/hospital1.jpg');
+		url('${pageContext.request.contextPath}/views/images/Receptionist home page 1 (2).png');
 }
 
 /* ===== HERO CONTENT LEFT ALIGN FIX ===== */
@@ -5140,6 +5140,13 @@ to {
 				</div>
 					<p style="color: #bbb; margin-bottom: 20px; line-height: 1.7;">Complete
 						Hospital Information Management System.</p>
+						
+					<p><i class="fas fa-clock"></i>
+							
+								<strong>Support Hours</strong><br>
+								24/7 Support Available
+							
+					</p>
 					<div class="social-links">
 						<a href="https://www.facebook.com/share/1G5y5J3xwt/" target="_blank"><i
 							class="fab fa-facebook-f"></i></a> 
@@ -5161,6 +5168,12 @@ to {
 								About Product</a></li>
 						<li><a href="${pageContext.request.contextPath}/contactus"><i class="fas fa-chevron-right"></i>
 								Contact Us</a></li>
+					    <li><i class="fas fa-envelope"></i>
+							
+								<strong>Email</strong>
+								<p>yuvicare.hims@manasindustry.com</p>
+							
+						</li>
 						<!-- <li><a href="#contact"><i class="fas fa-chevron-right"></i>
 								Contact</a></li> -->
 					</ul>
@@ -5179,6 +5192,15 @@ to {
 								YUVICARE Pharmacy</li>
 						<li><i class="fas fa-chevron-right"></i>
 								YUVICARE Telemedicine</li>
+								
+					    <li>
+                           <i class="fa-solid fa-tty"></i>
+                            
+                                <strong>Phone</strong>
+                                <p>0712 2557474, 0712 2557575</p>
+                           
+                        </li>
+						
 					</ul>
 				</div>
 
@@ -5197,23 +5219,8 @@ to {
 								<p>9156248809, 9699836133</p>
 							</div></li>
 							
-							 <li>
-                           <i class="fa-solid fa-tty"></i></i>
-                            <div>
-                                <strong>Phone</strong>
-                                <p>0712 2557474, 0712 2557575</p>
-                            </div>
-                        </li>
-						<li><i class="fas fa-envelope"></i>
-							<div>
-								<strong>Email</strong>
-								<p>yuvicare.hims@manasindustry.com</p>
-							</div></li>
-						<li><i class="fas fa-clock"></i>
-							<div>
-								<strong>Support Hours</strong>
-								<p>24/7 Support Available</p>
-							</div></li>
+							
+						
 					</ul>
 				</div>
 			</div>
